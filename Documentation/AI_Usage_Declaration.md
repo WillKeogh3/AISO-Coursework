@@ -21,7 +21,7 @@
   
   Analysing results                                    It was used to help me desrcibe my results and give me a basic idea of what to write about in the report.
   
-  Documentation, comments                              Used to generate this document and .README
+  Documentation, comments                              Used to generate this document, the layout of SOFTWARE_LICENCES.md and the structure of .README.
   
 
 ## 3. Student review and responsibility
@@ -38,7 +38,9 @@
 
   Other relevant information          
   -----------------------------------------------------------------------
-  Gen AI has not been used to generate any of my documentation (par this), that includes my report writing and diagrams i may use. All work is my own and any other will be credited correctly.
+  Gen AI has not been used to generate any of my technical report, that includes my writing and diagrams i may use. All work is my own and any other will be credited correctly.
+  
+  All evaluations and descriptions in my report are my own and AI has not been used to generate any parts.
 
 
 ## 4. Declaration
