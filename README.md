@@ -110,7 +110,6 @@ The notebooks use relative paths to access the dataset and save experimental res
 
 The algorithm implementations are stored separately in `src/` can be imported if required.
 
-```
 ## Experimental Methodology
 
 Both algorithms were evaluated using repeated independent runs and different problem sizes.
