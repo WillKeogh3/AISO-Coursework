@@ -1,5 +1,7 @@
 # Travelling Salesperson Problem – AI Search and Optimisation
 
+Video link: https://youtu.be/9so_CwRvWcg
+
 ## Project Overview
 
 This project investigates the Travelling Salesperson Problem (TSP) using two optimisation algorithms: **Simulated Annealing (SA)** and a **Genetic Algorithm (GA)**.
